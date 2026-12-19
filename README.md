@@ -1,6 +1,6 @@
 # vibe-coding
 
-Short meme video (~14 s, 720p) about the future of vibe coding: programming as taste, not technical ability.
+Short meme video (~14s, 720p) about the future of vibe coding: programming as taste, not technical ability.
 
 ## References
 
@@ -13,6 +13,7 @@ Short meme video (~14 s, 720p) about the future of vibe coding: programming as t
 - [punk-rock-of-coding.srt](./punk-rock-of-coding.srt) - subtitles
 - `punk-rock-of-coding.kdenlive` - edit project (HD 720p 30 fps)
 - `yt-720_sE1teB5bN-w.mp4` - local-only source, excluded via `.gitignore`
+- `overdub/` - ai overdub version
 
 ## Tools used
 
